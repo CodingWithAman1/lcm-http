@@ -3,7 +3,7 @@ import math
 
 app = Flask(__name__)
 
-@app.route('/shruti.sharma6386@gmail.com')
+@app.route('/shruti_sharma6386_gmail_com')
 def lcm():
 
     x = request.args.get('x')
